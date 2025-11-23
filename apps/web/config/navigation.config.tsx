@@ -1,4 +1,4 @@
-import { Home, User } from 'lucide-react';
+import { BarChart3, Database, Home, MessageSquare, User } from 'lucide-react';
 import { z } from 'zod';
 
 import { NavigationConfigSchema } from '@kit/ui/navigation-schema';
@@ -16,6 +16,21 @@ const routes = [
         path: pathsConfig.app.home,
         Icon: <Home className={iconClasses} />,
         end: true,
+      },
+      {
+        label: 'Dashboard',
+        path: pathsConfig.app.csvDashboard,
+        Icon: <BarChart3 className={iconClasses} />,
+      },
+      {
+        label: 'Data Management',
+        path: pathsConfig.app.dataSection,
+        Icon: <Database className={iconClasses} />,
+      },
+      {
+        label: 'Chatbot',
+        path: pathsConfig.app.chatbot,
+        Icon: <MessageSquare className={iconClasses} />,
       },
     ],
   },

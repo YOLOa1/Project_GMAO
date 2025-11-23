@@ -12,6 +12,9 @@ const PathsSchema = z.object({
   app: z.object({
     home: z.string().min(1),
     profileSettings: z.string().min(1),
+    csvDashboard: z.string().min(1),
+    dataSection: z.string().min(1),
+    chatbot: z.string().min(1),
   }),
 });
 
@@ -27,6 +30,9 @@ const pathsConfig = PathsSchema.parse({
   app: {
     home: '/home',
     profileSettings: '/home/settings',
+    csvDashboard: '/home/csv-dashboard',
+    dataSection: '/home/DataManagement',
+    chatbot: '/home/chatbot',
   },
 } satisfies z.infer<typeof PathsSchema>);
 

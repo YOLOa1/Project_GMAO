@@ -1,6 +1,8 @@
 {
   "extends": "@kit/tsconfig/base.json",
   "compilerOptions": {
+    "jsx": "preserve",
+    "moduleResolution": "bundler",
     "baseUrl": ".",
     "paths": {
       "~/*": ["./app/*"],
@@ -23,7 +25,7 @@
     "./config/**/*.ts",
     "components/**/*",
     "lib/**/*.ts",
-    "app"
+    "app/**/*"
   ],
   "exclude": ["node_modules", ".next"]
 }

@@ -3,7 +3,7 @@ import { z } from 'zod';
 
 import { NavigationConfigSchema } from '@kit/ui/navigation-schema';
 
-import pathsConfig from '~/config/paths.config';
+import pathsConfig from './paths.config';
 
 const iconClasses = 'w-4';
 
@@ -32,6 +32,12 @@ const routes = [
         path: pathsConfig.app.chatbot,
         Icon: <MessageSquare className={iconClasses} />,
       },
+
+      {
+        label:'PDR',
+        path: pathsConfig.app.PDR,
+        Icon:<Database className={iconClasses} />,
+      }
     ],
   },
   {

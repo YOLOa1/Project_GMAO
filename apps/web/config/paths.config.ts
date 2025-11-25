@@ -15,6 +15,8 @@ const PathsSchema = z.object({
     csvDashboard: z.string().min(1),
     dataSection: z.string().min(1),
     chatbot: z.string().min(1),
+    PDR: z.string().min(1),
+
   }),
 });
 
@@ -33,6 +35,7 @@ const pathsConfig = PathsSchema.parse({
     csvDashboard: '/home/csv-dashboard',
     dataSection: '/home/DataManagement',
     chatbot: '/home/chatbot',
+    PDR: '/home/pdr',
   },
 } satisfies z.infer<typeof PathsSchema>);
 

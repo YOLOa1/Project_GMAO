@@ -1,4 +1,4 @@
-import { BarChart3, Database, Home, MessageSquare, User } from 'lucide-react';
+import { BarChart3, Database, Home, MessageSquare, User, AlertTriangle, FileText } from 'lucide-react';
 import { z } from 'zod';
 
 import { NavigationConfigSchema } from '@kit/ui/navigation-schema';
@@ -34,9 +34,14 @@ const routes = [
       },
 
       {
-        label:'PDR',
-        path: pathsConfig.app.PDR,
-        Icon:<Database className={iconClasses} />,
+        label: 'AMDEC',
+        path: pathsConfig.app.AMDEC,
+        Icon: <AlertTriangle className={iconClasses} />,
+      },
+      {
+        label: 'Work Orders',
+        path: pathsConfig.app.otCreator,
+        Icon: <FileText className={iconClasses} />,
       }
     ],
   },
